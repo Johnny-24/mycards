@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./styles.css">
+	<title>MyCards</title>
+</head>
+<body>
+	<header class="header">
+		<h1 class="title"><a href="/">MyCards</a></h1>
+		<button class="btn" id="add-card">Добавить</button>
+	</header>
+	<main>
+		<div class="container">
+			<ul class="list">
+				<li class="card">
+					<h3>Пятерочка</h3>
+					<div class="controls">
+						<div class="controls__btn">...</div>
+						<div class="controls__wrap">
+							<button>Редактировать</button>
+							<button>Удалить</button>
+						</div>
+					</div>
+				</li>
+				<li class="card">
+					<div class="controls">
+						<div class="controls__btn">...</div>
+						<div class="controls__wrap">
+							<button>Редактировать</button>
+							<button>Удалить</button>
+						</div>
+					</div>
+					<h3>Магнит</h3>
+				</li>
+				<li class="card">
+					<div class="controls">
+						<div class="controls__btn">...</div>
+						<div class="controls__wrap">
+							<button>Редактировать</button>
+							<button>Удалить</button>
+						</div>
+					</div>
+					<h3>Перекресток</h3>
+				</li>
+				<li class="card">
+					<div class="controls">
+						<div class="controls__btn">...</div>
+						<div class="controls__wrap">
+							<button>Редактировать</button>
+							<button>Удалить</button>
+						</div>
+					</div>
+					<h3>Zolla</h3>
+				</li>
+				<li class="card">
+					<div class="controls">
+						<div class="controls__btn">...</div>
+						<div class="controls__wrap">
+							<button>Редактировать</button>
+							<button>Удалить</button>
+						</div>
+					</div>
+					<h3>DNS</h3>
+				</li>
+			</ul>
+		</div>
+
+		<!--modal-->
+		<div class="modal" id="modal-detail">
+			<img class="modal__img" src="https://optim.tildacdn.com/tild3137-3632-4634-b534-663336633133/-/format/webp/199_0712221819179.jpg.webp" alt="">
+			<h3>Пятерочка</h3>
+			<button class="btn" id="modal-detail-close">Закрыть</button>
+		</div>
+
+		<!--modal-->
+		<div class="modal" id="modal-confirm">
+			<h3>Вы действительно хотите удалить ?</h3>
+			<button class="btn" id="confirm-yes">Да</button>
+			<button class="btn" id="confirm-no">Нет</button>
+		</div>
+	</main>
+	<script src="./scripts.js" ></script>
+</body>
+</html>
+
